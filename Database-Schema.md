@@ -1,6 +1,6 @@
 ``` js
 
-Users
+Users:
 {
  firstName: string,
  lastName: string,
@@ -48,7 +48,7 @@ Medication:
  purpose: includes: [epilepsy, depression, anxiety, pain]
 }
 
-Medical History
+MedicalHistory
 
 {
  BDI: integer,
@@ -58,7 +58,7 @@ Medical History
  neuroPace: boolean,
 }
 
-Experimental Tasks
+ExperimentalTasks
 {
  name: string [includes: list],
  date: date,
