@@ -1,6 +1,6 @@
 ``` js
 
-**Users**
+Users
 {
  firstName: string,
  lastName: string,
@@ -12,7 +12,7 @@
 }
 
 
-**Patient Master:**
+Patient Master:
 {
 
  researchID: string,
@@ -27,7 +27,7 @@
  
 }
 
-**Demographics:**
+Demographics:
 
 {
  userId: integer,
@@ -41,14 +41,14 @@
  nativeLanguages: string, [includes: ??]
 }
 
-**Medication:**
+Medication:
 
 {
  name: string,
  purpose: includes: [epilepsy, depression, anxiety, pain]
 }
 
-**Medical History**
+Medical History
 
 {
  BDI: integer,
@@ -58,7 +58,7 @@
  neuroPace: boolean,
 }
 
-**Experimental Tasks**
+Experimental Tasks
 {
  name: string [includes: list],
  date: date,
