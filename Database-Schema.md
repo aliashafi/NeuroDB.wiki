@@ -1,3 +1,5 @@
+``` js
+
 **Users**
 {
  firstName: string,
@@ -63,3 +65,4 @@
  researchers: includes [users],
  notes: text
 }
+```
