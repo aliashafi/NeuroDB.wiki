@@ -3,9 +3,9 @@
 
 ## **1. User Auth**
 * User can sign in
- ** default user is view only and must be approved by admin to get access
- ** upon submission, the admin will have to approve
- ** user is either admin (can edit/add/update) or collaborator (can only view)
+ * default user is view only and must be approved by admin to get access
+ * upon submission, the admin will have to approve
+ * user is either admin (can edit/add/update) or collaborator (can only view)
 
 * User can sign up
 * Demo login 
