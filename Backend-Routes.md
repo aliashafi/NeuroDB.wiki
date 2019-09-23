@@ -1,44 +1,44 @@
 Backend Routes
 
 **Users**
-  -/register
-  -/login
-  -/logout
-  -/show/:id
-  -/update/:id,
-  -destroy/:id
+  * /register
+  * /login
+  * /logout
+  * /show/:id
+  * /update/:id,
+  * /destroy/:id
 
 **Patients**
-  -/create
-  -/index
-  -/update/:id
-  -/show/:id
-  -/destroy/:id
+  * /create
+  * /index
+  * /update/:id
+  * /show/:id
+  * /destroy/:id
 
 
 
 **Demographics**
 
 -demographics
-  -/pateint/:id/
-  -/update/:id
-  -/show/:id
-  -/destroy/:id
+  * /pateint/:id/
+  * /update/:id
+  * /show/:id
+  * /destroy/:id
 
 
 
 **MedicalHistory**
 
 medicalHistory
-  -/patient/:id
-  -/update/:id
-  -/show/:id
-  -/destroy/:id
+  * /patient/:id
+  * /update/:id
+  * /show/:id
+  * /destroy/:id
 
 **Tasks**
 
 /tasks
-  -/pateint/:id/
-  -/update/:id
-  -/show/:id
-  -/destroy/:id
+  * /pateint/:id/
+  * /update/:id
+  * /show/:id
+  * /destroy/:id
