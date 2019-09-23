@@ -38,7 +38,7 @@ medicalHistory
 **Tasks**
 
 /tasks
-  * /pateint/:id/
+  * /patient/:id/
   * /update/:id
   * /show/:id
   * /destroy/:id
@@ -46,7 +46,7 @@ medicalHistory
 **Imaging**
 
 /imaging
-  * /pateint/:id/
+  * /patient/:id/
   * /update/:id
   * /show/:id
   * /destroy/:id
