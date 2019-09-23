@@ -52,10 +52,10 @@
 
 **Components:**
  * statsPageContainer
- * statsPage
- * barGraph
- * lineGraph
- * prettyGraph :)
- * search/filter... idk
+   * statsPage
+   * barGraph
+   * lineGraph
+   * prettyGraph :)
+   * search/filter... idk
 
 
