@@ -61,7 +61,7 @@ MedicalHistory
 ExperimentalTasks
 {
  name: string [includes: list of tasks],
- date: date,
+ dateTime: datetime,
  researchers: includes [users],
  notes: text
 }
