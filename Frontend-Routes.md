@@ -1,10 +1,10 @@
-FrontEnd Routes
+### FrontEnd Routes
 
 `/`
 
 **Components:**
-splashPage
-navBar
+* splashPage
+* navBar
 
 
 `/login` 
