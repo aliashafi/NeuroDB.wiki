@@ -42,3 +42,11 @@ medicalHistory
   * /update/:id
   * /show/:id
   * /destroy/:id
+
+**Imaging**
+
+/imaging
+  * /pateint/:id/
+  * /update/:id
+  * /show/:id
+  * /destroy/:id
