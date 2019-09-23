@@ -12,8 +12,8 @@
 `/signup`
 
 **Components:**
-* registerForm
-   * registerFormContainer
+* registerFormContainer
+   * registerForm
 
 
 `/patients`
