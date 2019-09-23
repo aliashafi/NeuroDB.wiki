@@ -18,46 +18,44 @@ navBar
 
 `/patients`
 
-patientIndexContainer
-patientIndex
-patientModalQuickShow (on click)
-advancedSearchModal
+* patientIndexContainer
+  * patientIndex
+      * patientModalQuickShow (on click)
+      * advancedSearchModal
 
 
-/patients/:patientId
+`/patients/:patientId`
 
-patientShowContainer
-patientShow
+* patientShowContainer
+  * patientShow
      (the below are tabs that will be displayed on the patientShow)
-
-patientDemographicsShow
-patientImagingShow
-patientTasksShow
-patientTaskForm
-patientMedicalHistoryShow
-
-
-/patient/create
-
-/patient/edit
-
-Components: 
-createPatientFormContainer
-createPatient
-createDemographics
-createImaging
-createTasks
-createMedicalHistory
+    * patientDemographicsShow
+    * patientImagingShow
+    * patientTasksShow
+    * patientTaskForm
+    * patientMedicalHistoryShow
 
 
-/stats
+`/patient/create`
+`/patient/edit`
 
-Components
-statsPageContainer
-statsPage
-barGraph
-lineGraph
-prettyGraph :)
-search/filter... idk
+**Components:**
+ * createPatientFormContainer
+ * createPatient
+ * createDemographics
+ * createImaging
+ * createTasks
+ * createMedicalHistory
+
+
+`/stats`
+
+**Components:**
+ * statsPageContainer
+ * statsPage
+ * barGraph
+ * lineGraph
+ * prettyGraph :)
+ * search/filter... idk
 
 
