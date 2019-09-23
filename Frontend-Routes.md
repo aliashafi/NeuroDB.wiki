@@ -41,11 +41,11 @@
 
 **Components:**
  * createPatientFormContainer
- * createPatient
- * createDemographics
- * createImaging
- * createTasks
- * createMedicalHistory
+   * createPatient
+   * createDemographics
+   * createImaging
+   * createTasks
+   * createMedicalHistory
 
 
 `/stats`
