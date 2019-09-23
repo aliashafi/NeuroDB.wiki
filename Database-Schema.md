@@ -60,7 +60,7 @@ MedicalHistory
 
 ExperimentalTasks
 {
- name: string [includes: list],
+ name: string [includes: list of tasks],
  date: date,
  researchers: includes [users],
  notes: text
