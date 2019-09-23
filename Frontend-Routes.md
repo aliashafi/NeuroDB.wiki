@@ -21,7 +21,7 @@
 * patientIndexContainer
   * patientIndex
       * patientModalQuickShow (on click)
-      * advancedSearchModal
+      * advancedSearchSideBar
 
 
 `/patients/:patientId`
